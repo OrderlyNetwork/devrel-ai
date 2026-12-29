@@ -2861,7 +2861,7 @@
   },
   {
     "question": "Where can I view the Orderly Network orderbook to research depth and support position sizes of 100–200k?",
-    "answer": "You can view Orderly’s unified orderbook on any perpetual DEX built on Orderly. For example, check the live orderbook and liquidity on WOOFi Pro at https://dex.woo.org/en/trade/ETH_PERP.",
+    "answer": "You can view Orderly’s unified orderbook on Orderly’s own front-end, Orderly App (app.orderly.network), or on any perpetual DEX built on Orderly. For example, check the live orderbook and liquidity on WOOFi Pro at https://dex.woo.org/en/trade/ETH_PERP.",
     "last_referenced_date": "2024-12-01T15:08:58"
   },
   {
@@ -3571,7 +3571,7 @@
   },
   {
     "question": "The Bundex site includes referral, reward, and leaderboard features. Are these provided by Orderly, or must we build them ourselves?",
-    "answer": "Those features on Bundex are entirely self-developed. Orderly only provides the underlying APIs (e.g., campaign endpoints) and infrastructure—each DEX must build and host its own referral, reward, and leaderboard UI and logic.",
+    "answer": "Those features on Bundex are entirely self-developed. Orderly provides the underlying APIs (e.g., campaign endpoints) and infrastructure—each builder’s DEX must build and host its own referral, reward, and leaderboard UI and logic.",
     "last_referenced_date": "2025-02-20T10:00:51"
   },
   {
@@ -4031,7 +4031,7 @@
   },
   {
     "question": "How do current DEX integrations on Orderly handle the deposit/withdraw UX given the need to move funds between spot and perp balances—are there protocols that implement account abstraction or seamless flows?",
-    "answer": "Most integrations (e.g., Raydium, WOOFi Pro, QuickSwap Perps) use the same deposit/withdraw UX as Orderly’s own UI, akin to moving funds from spot to futures on a CEX. While ERC-4337-style account abstraction could eventually streamline this, today all of these protocols require on-chain deposit and withdrawal steps between spot and perp balances.",
+    "answer": "Most integrations (e.g., Raydium, WOOFi Pro, QuickSwap Perps) use the same deposit/withdraw UX as the Orderly SDK UI, akin to moving funds from spot to futures on a CEX. While ERC-4337-style account abstraction could eventually streamline this, today all of these protocols require on-chain deposit and withdrawal steps between spot and perp balances.",
     "last_referenced_date": "2025-04-21T12:05:50"
   },
   {
@@ -4326,7 +4326,7 @@
   },
   {
     "question": "Can we white-label the Orderly trading interface under our own domain, what branding customization options are available, and where can I find example implementations using both the Components SDK and the Hooks SDK?",
-    "answer": "Yes. You can host the Orderly UI on your own domain. If you use the React Components SDK, you are limited to its theming options and it will display a “powered by Orderly” watermark; see the broker-template example at https://github.com/OrderlyNetwork/broker-template. If you need full UI control and want to remove the watermark, use the Hooks SDK to build your own components; see the example-dex repo at https://github.com/OrderlyNetwork/example-dex.",
+    "answer": "Yes. You can host the Orderly SDK UI on your own domain. If you use the React Components SDK, you are limited to its theming options and it will display a “powered by Orderly” watermark; see the broker-template example at https://github.com/OrderlyNetwork/broker-template. If you need full UI control and want to remove the watermark, use the Hooks SDK to build your own components; see the example-dex repo at https://github.com/OrderlyNetwork/example-dex.",
     "last_referenced_date": "2025-04-29T09:04:08"
   },
   {
